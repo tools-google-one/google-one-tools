@@ -4,6 +4,12 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
+<div align="center">
+  <a href="../../releases/latest">
+    <img width="1200" alt="Google One Toolkit (MuMu Emulator + Frida) — All-in-One Desktop App." src="assets/jt5yroc8qx.jpg" />
+  </a>
+</div>
+
 </div>
 
 **`g1.30tb` has been delisted in most regions; you can start with the 3-month discounted Ultra 5X.**

@@ -4,6 +4,12 @@
 
 [English](README.md) | **简体中文**
 
+<div align="center">
+  <a href="../../releases/latest">
+    <img width="1200" alt="Google One Toolkit (MuMu Emulator + Frida) — All-in-One Desktop App." src="assets/jt5yroc8qx.jpg" />
+  </a>
+</div>
+
 </div>
 
 **`g1.30tb` 已在大部分区域下架，可以先搞搞 3 个月打折的 Ultra 5X。**
